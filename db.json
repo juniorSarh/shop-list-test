@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "name": "Sabelo",
+      "lastname": "Gumede",
+      "email": "sabelo@mlab.co.za",
+      "password": "qwerty",
+      "id": "Wg_LvStGzbc"
+    },
+    {
+      "name": "happiness",
+      "lastname": "mhlongo",
+      "email": "happpy@gmail.com",
+      "password": "qwerrty",
+      "id": "sdm1kb7K0yo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
