@@ -1,1 +1,12 @@
-{}
+{
+  "users": [
+    {
+      "name": "Sabelo",
+      "lastname": "Gumede",
+      "email": "sabelo@mlab.co.za",
+      "password": "vcvcxz",
+      "id": "qOuV8mEfIf8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
