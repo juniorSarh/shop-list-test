@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
-import { useAppDispatch, useAppSelector } from './hooks'; 
-import { registerUser, resetRegisterState } from './registerSlice';
+import { useAppDispatch, useAppSelector } from '../hooks'; 
+import { registerUser, resetRegisterState } from '../registerSlice';
 
 const RegisterForm = () => {
   const dispatch = useAppDispatch(); 

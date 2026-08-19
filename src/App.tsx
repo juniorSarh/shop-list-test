@@ -1,4 +1,4 @@
-import AddData from './AddData'
+import Register from './pages/register'
 import './App.css'
 
 function App() {
@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-      <AddData/>
+      <Register/>
     </>
   )
 }
